@@ -1,0 +1,69 @@
+23:01:51.973 [main] INFO  -  Starting Testcase TC001_AccountRegi
+23:01:52.267 [main] INFO  -  clicked on myaccount
+23:01:52.920 [main] INFO  - clicked onregister 
+23:01:52.921 [main] INFO  -  providing custer details
+12:58:15.047 [main] INFO  -  Starting Testcase TC001_AccountRegi
+12:58:15.070 [main] ERROR -  Test fail
+12:58:15.071 [main] DEBUG - Debug log
+12:59:39.956 [main] INFO  -  Starting Testcase TC001_AccountRegi
+12:59:39.979 [main] ERROR -  Test fail
+12:59:39.979 [main] DEBUG - Debug log
+13:01:31.285 [main] INFO  -  Starting Testcase TC001_AccountRegi
+13:01:31.308 [main] ERROR -  Test fail
+13:01:31.309 [main] DEBUG - Debug log
+13:02:50.116 [main] INFO  -  Starting Testcase TC001_AccountRegi
+13:02:50.400 [main] INFO  -  clicked on myaccount
+13:02:51.023 [main] INFO  - clicked onregister 
+13:02:51.024 [main] INFO  -  providing custer details
+13:08:46.051 [main] INFO  -  Starting Testcase TC001_AccountRegi
+13:08:46.391 [main] INFO  -  clicked on myaccount
+13:08:46.958 [main] INFO  - clicked onregister 
+13:08:46.959 [main] INFO  -  providing custer details
+13:09:06.211 [main] INFO  -  Starting Testcase TC001_AccountRegi
+13:09:06.775 [main] INFO  -  clicked on myaccount
+13:09:07.607 [main] INFO  - clicked onregister 
+13:09:07.607 [main] INFO  -  providing custer details
+13:09:07.943 [main] ERROR -  Test fail
+13:09:07.943 [main] DEBUG - Debug log
+13:09:07.987 [main] INFO  -  Starting Testcase TC001_AccountRegi
+13:09:07.994 [main] ERROR -  Test fail
+13:09:07.995 [main] DEBUG - Debug log
+13:10:05.478 [TestNG-tests-1] INFO  -  Starting Testcase TC001_AccountRegi
+13:10:05.750 [TestNG-tests-1] INFO  -  clicked on myaccount
+13:10:07.911 [TestNG-tests-1] INFO  - clicked onregister 
+13:10:07.913 [TestNG-tests-1] INFO  -  providing custer details
+13:10:08.028 [TestNG-tests-2] INFO  -  Starting Testcase TC001_AccountRegi
+13:10:08.214 [TestNG-tests-2] INFO  -  clicked on myaccount
+13:10:08.797 [TestNG-tests-2] INFO  - clicked onregister 
+13:10:08.802 [TestNG-tests-2] INFO  -  providing custer details
+22:24:36.311 [main] INFO  -  This is the logger
+22:25:39.614 [main] INFO  -  This is the logger
+22:30:56.057 [main] INFO  -  This is the logger
+19:00:08.065 [main] INFO  -  This is the logger
+19:20:21.071 [main] INFO  -  This is the logger
+19:21:42.939 [main] INFO  -  This is the logger
+19:25:12.192 [main] INFO  -  This is the logger
+19:31:37.324 [main] INFO  -  This is the logger
+19:35:17.238 [main] INFO  -  This is the logger
+19:39:40.366 [main] INFO  -  This is the logger
+19:53:39.955 [main] INFO  -  Starting Testcase TC001_AccountRegi
+19:53:40.201 [main] INFO  -  clicked on myaccount
+19:53:40.779 [main] INFO  - clicked onregister 
+19:53:40.781 [main] INFO  -  providing custer details
+19:54:54.039 [main] INFO  -  Starting Testcase TC001_AccountRegi
+19:54:54.338 [main] INFO  -  clicked on myaccount
+19:54:54.864 [main] INFO  - clicked onregister 
+19:54:54.867 [main] INFO  -  providing custer details
+20:17:34.092 [main] INFO  -  This is the logger
+20:23:31.200 [main] INFO  -  Starting Testcase TC001_AccountRegi
+20:23:31.345 [main] INFO  -  clicked on myaccount
+20:23:32.555 [main] INFO  - clicked onregister 
+20:23:32.557 [main] INFO  -  providing custer details
+20:23:48.383 [main] INFO  -  This is the logger
+15:22:57.690 [main] INFO  -  This is the logger
+15:23:52.046 [main] INFO  -  Starting Testcase TC001_AccountRegi
+15:23:52.676 [main] INFO  -  clicked on myaccount
+15:23:53.595 [main] INFO  - clicked onregister 
+15:23:53.601 [main] INFO  -  providing custer details
+15:24:11.468 [main] INFO  -  This is the logger
+15:59:30.330 [main] INFO  -  This is the logger
